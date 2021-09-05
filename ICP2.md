@@ -1,3 +1,4 @@
+Hello Professor/TA, 
 I am writing this page to let you know what all i have learnt in this ICP2 assignment. 
 Task1: **HTML Task****
 Created the basic html page using paragraph, division, span element, learnt about inline and block elements(tables, address , video)  and attached clickable image and video references. 
